@@ -4,7 +4,7 @@
 
 Código das aulas do curso **Lógica de Programação com Java** (Treina Recife), do Prof. Rodrigo Lyra, organizado em um projeto Java que você pode abrir, rodar e testar.
 
-🌐 Portal do curso, com slides e exercícios: https://rodrigolyragti.github.io/logica-java/
+🌐 Página de apoio às aulas, com slides e exercícios: https://rodrigolyragti.github.io/logica-java/
 
 ## Conteúdo
 
@@ -38,4 +38,4 @@ Requisito: JDK 21 ou mais novo.
 ## Licença
 
 - Código: [MIT](LICENSE)
-- Material do curso (slides, exercícios e textos, no [portal](https://github.com/rodrigolyragti/logica-java)): CC BY-NC-SA 4.0
+- Material do curso (slides, exercícios e textos, no repositório [logica-java](https://github.com/rodrigolyragti/logica-java)): CC BY-NC-SA 4.0
