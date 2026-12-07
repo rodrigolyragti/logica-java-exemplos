@@ -16,6 +16,7 @@ Código das aulas do curso **Lógica de Programação com Java** (Treina Recife)
 | [04](src/main/java/aula04) | Manipulação de Strings | `MetodosString`, `SomaData`, `ContaVogais` |
 | [05](src/main/java/aula05) | Arrays (vetores) | `Notas`, `MediaArray`, `MaiorValor` |
 | [06](src/main/java/aula06) | ArrayList | `Listas`, `ListaCompras` |
+| [07](src/main/java/aula07) | Métodos (funções) | `Moldura`, `Notas`, `Calculadora` |
 
 Em vários exemplos, a regra principal fica num método separado (por exemplo, `Conceito.conceito(nota)`), e o `main` só cuida da entrada e da saída. Assim dá para testar a lógica com testes automáticos, que ficam em [`src/test/java`](src/test/java).
 
